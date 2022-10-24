@@ -8,5 +8,5 @@
 * [Blockquotes](https://github.com/Dikshya-2/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/Dikshya-2/Studieteknik/wiki/List)
 * [Paragraphs](https://github.com/Dikshya-2/Studieteknik/wiki/Paragraphs)
-### [My kanban board](https://github.com/users/Dikshya-2/projects/2/views/1)
+### [My board](https://github.com/users/Dikshya-2/projects/2/views/1)
 
