@@ -3,7 +3,7 @@
 ### [Tutorial](https://www.markdowntutorial.com/)
 * [Italic-og-Bold]( https://github.com/Dikshya-2/Studieteknik/wiki/Italic-og-Bold)
 * [Headers](https://github.com/Dikshya-2/Studieteknik/wiki/Headers)
-*[Links]( https://github.com/Dikshya-2/Studieteknik/wiki/Links)
+* [Links]( https://github.com/Dikshya-2/Studieteknik/wiki/Links)
 * [Images](https://github.com/Dikshya-2/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/Dikshya-2/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/Dikshya-2/Studieteknik/wiki/List)
