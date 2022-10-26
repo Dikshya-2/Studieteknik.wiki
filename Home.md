@@ -19,5 +19,5 @@ Softwareudviklingsmodeller
 
 
 H3 Hovedforløb
-* beskrev her
+* Create a new game by entering a name and an optional description
 
