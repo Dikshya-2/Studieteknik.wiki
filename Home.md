@@ -12,16 +12,17 @@
 Softwareudviklingsmodeller
 1.  Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet (vandsfaldsmodellen).
 
-2. En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (vandsfaldsmodellen).
+2. En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (Agil model).
 
 3. Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge 
-   app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) (Agil model).
+   app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) (vandsfaldsmodellen).
 
 
 H3 Hovedforløb
-* Create a new game by entering a name and an optional description
-1. Søger elev navn
-2. Søger fags
-3. Søger lære navn
+* Create a new programme by entering a name and an optional description
+* Søg på fag (tast 1)
+* Søg på lærer (tast 2)
+* Søg på elev (tast 3
+Applikation vil viser et manue, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list.
 
 
