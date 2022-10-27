@@ -23,6 +23,7 @@ H3 Hovedforløb
 * Søg på fag (tast 1)
 * Søg på lærer (tast 2)
 * Søg på elev (tast 3
-Applikation vil viser et manue, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list.
+
+  Applikation vil viser et manue, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list.
 
 
