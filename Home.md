@@ -20,4 +20,8 @@ Softwareudviklingsmodeller
 
 H3 Hovedforløb
 * Create a new game by entering a name and an optional description
+1. Søger elev navn
+2. Søger fags
+3. Søger lære navn
+
 
