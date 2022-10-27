@@ -27,6 +27,6 @@ H3 Hovedforløb
   Applikation vil viser et manue, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list.
 
 
-[UseCase og beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
+[UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
 
 
