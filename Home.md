@@ -18,6 +18,8 @@ Softwareudviklingsmodeller
    app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) (vandsfaldsmodellen).
 
 
+[UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
+
 H3 Hovedforløb
 * Create a new programme by entering a name and an optional description
 * Søg på fag (tast 1)
@@ -25,8 +27,5 @@ H3 Hovedforløb
 * Søg på elev (tast 3
 
   Applikation vil viser et manue, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list.
-
-
-[UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
 
 
