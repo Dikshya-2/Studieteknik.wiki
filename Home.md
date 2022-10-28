@@ -30,7 +30,7 @@ H3 Hovedforløb
 * Søg på lærer (tast 2)
 * Søg på elev (tast 3
 
-  Applikation vil viser et menu, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list og den 3 søg knappe har 3 forskellig link til anden side. Hvor bruger kan angive en af 
+  Applikation vil viser et menu, hvor bruger kan vælge 3 forskellige function når bruger søger for fag, så de skal trykke nr.1. Hvis bruger søger for lære, så de trykke nr.2 og de sidst nr.3 vil viser elev list og den 3 søg knappe har 3 forskellig link til anden side. Hvor bruger kan angive en navn, det vil viser hele detail af den navn. 
 
 
 [Wireframe](https://github.com/Dikshya-2/Studieteknik/wiki/Wireframe)
