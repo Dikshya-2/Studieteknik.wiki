@@ -22,6 +22,8 @@ Agil model
 
 *  En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (Agil model).
 
+Wireframes, Mockup & UseCase
+
 [UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
 
 H3 Hovedforløb
