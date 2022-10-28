@@ -10,13 +10,17 @@
 * [Paragraphs](https://github.com/Dikshya-2/Studieteknik/wiki/Paragraphs)
 ### [My board](https://github.com/users/Dikshya-2/projects/2/views/1)
 Softwareudviklingsmodeller
-1.  Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet (vandsfaldsmodellen).
 
-2. En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (Agil model).
+vandsfaldsmodellen
 
-3. Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge 
+*   Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet (vandsfaldsmodellen).
+
+*  Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge 
    app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation) (vandsfaldsmodellen).
 
+Agil model
+
+*  En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (Agil model).
 
 [UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
 
