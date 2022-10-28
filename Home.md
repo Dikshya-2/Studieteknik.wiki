@@ -9,7 +9,8 @@
 * [Lists](https://github.com/Dikshya-2/Studieteknik/wiki/List)
 * [Paragraphs](https://github.com/Dikshya-2/Studieteknik/wiki/Paragraphs)
 ### [My board](https://github.com/users/Dikshya-2/projects/2/views/1)
-Softwareudviklingsmodeller
+
+## Softwareudviklingsmodeller
 
 ### vandsfaldsmodellen
 
@@ -22,7 +23,7 @@ Softwareudviklingsmodeller
 
 *  En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære (Agil model).
 
-### Wireframes, Mockup & UseCase
+## Wireframes, Mockup & UseCase
 
 [UseCase og Beskrivelse](https://github.com/Dikshya-2/Studieteknik/wiki/Usecase)
 
